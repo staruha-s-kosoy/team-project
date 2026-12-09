@@ -26,20 +26,22 @@ int main() {
 		cin >> choice;
 		switch (choice) {
 			// === БЛОК ОБРАБОТКИ: каждый участник добавляет свои case ===
-			case 4:
+			case 4: {
 				double F, S;
 				cout << "Введите силу F (Н) и площадь S (м^2): ";
 				cin >> F >> S;
 				if (S > 0) cout << "Давление P = " << pressure(F, S) << " Па\n";
-				else pressure(F, S); 
+				else pressure(F, S);
 				break;
-			case 5:
+			}
+			case 5: {
 				double rho, h;
 				cout << "Введите плотность жидкости rho (кг/м^3) и глубину h (м): ";
 				cin >> rho >> h;
 				if (rho >= 0 && h >= 0) cout << "Гидростатическое давление P = " << hydrostaticPressure(rho, h) << " Па\n";
 				else hydrostaticPressure(rho, h);
 				break;
+			}
 			case 6:
 				cout << "Введите катеты a и b: ";
 				cin >> a >> b;
