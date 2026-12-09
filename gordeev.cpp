@@ -1,4 +1,4 @@
-#include "ivanov.h"
+#include "gordeev.h"
 #include <cmath>
 
 double hypotenuse(double a, double b) {
