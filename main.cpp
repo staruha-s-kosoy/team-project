@@ -5,9 +5,12 @@
 #include "shevchenko.h"
 #include "gordeev.h"
 #include "bedarev.h"
+#include <locale.h>
 // === йнмеж акнйю ондйкчвемхи ===
 using namespace std;
 int main() {
+	setlocale(LC_ALL, "rus");
+
 	int choice;
 	double a, b;
 	do {
